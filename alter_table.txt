@@ -1,0 +1,3 @@
+-- SQL to alter the todos table to add category_id column and foreign key
+ALTER TABLE todos ADD COLUMN category_id INTEGER;
+ALTER TABLE todos ADD FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE SET NULL;

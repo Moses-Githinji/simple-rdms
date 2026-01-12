@@ -1,0 +1,20 @@
+{
+  "tables": {
+    "users": {
+      "schema": {
+        "id": {
+          "type": "number"
+        },
+        "name": {
+          "type": "string"
+        },
+        "age": {
+          "type": "number"
+        }
+      },
+      "primaryKey": "id",
+      "uniqueKeys": {},
+      "data": []
+    }
+  }
+}
